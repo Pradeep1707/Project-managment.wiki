@@ -1,3 +1,3 @@
 
-[SL.NO][StudentName][Hobbies][Address]
-[-----][-------
+|SL.NO|Student Name|Hobbies|Address|photo|
+|-----|-----------|-------|-------|-----|
