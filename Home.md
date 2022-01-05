@@ -7,4 +7,4 @@ Project management
 1. * Student name
 1. * Address
 1. * Photo
-1. * Intrest
+1. * Interest
